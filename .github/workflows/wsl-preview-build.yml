@@ -23,7 +23,7 @@ jobs:
       - name: Checkout exact PR commit
         uses: actions/checkout@v6
         with:
-          ref: 14c8e96d44253308b1e1bd3c1c8f516f358273a9
+          ref: 35c90cef50f9949b85f374aed50392d188f6eddc
 
       - name: Setup Node.js
         uses: actions/setup-node@v6
@@ -161,11 +161,11 @@ jobs:
         with:
           tag_name: agy-wsl-preview-9
           name: Antigravity WSL preview (unsigned) — agy-wsl-preview-9
-          target_commitish: 14c8e96d44253308b1e1bd3c1c8f516f358273a9
+          target_commitish: 35c90cef50f9949b85f374aed50392d188f6eddc
           prerelease: true
           make_latest: false
           body: |
-            Unsigned Windows x64 test build of `14c8e96d4` (`feat/agy-wsl-runtime-sqlite`, upstream PR #10532 / Issue #10530) based on upstream `v4.0.53+` (`8f0a0e4d0`).
+            Unsigned Windows x64 test build of `35c90cef5` (`feat/agy-wsl-runtime-sqlite`, upstream PR #10532 / Issue #10530) based on upstream `v4.0.53+` (`8f0a0e4d0`).
 
             Includes:
             - Cross-9P SQLite WAL snapshot reading (`agy_sqlite`) and safe WSL session deletion refusal
